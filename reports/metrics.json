@@ -1,0 +1,13 @@
+{
+  "n_accounts": 5000,
+  "n_mules": 156,
+  "recall_target": 0.9,
+  "local_pr_auc": 0.9235,
+  "local_roc_auc": 0.9868,
+  "local_false_positives_at_recall": 26,
+  "graph_pr_auc": 0.951,
+  "graph_roc_auc": 0.9934,
+  "graph_false_positives_at_recall": 8,
+  "rings_with_member_in_top": "15/15",
+  "top_n": 150
+}
