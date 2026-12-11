@@ -1,6 +1,6 @@
 # Money-Mule Network Detection with Graph Machine Learning
 
-![CI](https://github.com/ara-avetisyan-git/aml-mule-network-detection/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/TectorAML/aml-mule-network-detection/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
