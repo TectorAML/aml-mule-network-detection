@@ -1,6 +1,6 @@
 # Money-Mule Network Detection with Graph Machine Learning
 
-![CI](https://github.com/TectorAML/aml-mule-network-detection/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/TectorAML/aml-mule-network-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/aml-mule-network-detection/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -57,6 +57,8 @@ The network is built so that simple rules do **not** work:
 ## Quick start
 
 ```bash
+git clone https://github.com/TectorAML/aml-mule-network-detection.git
+cd aml-mule-network-detection
 pip install -r requirements.txt
 python -m mule_graph demo --accounts 5000 --rings 15 --out reports
 python -m pytest -q
